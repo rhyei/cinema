@@ -1,0 +1,14 @@
+allowBuilds:
+  lefthook: true
+  sharp: true
+
+ignoredBuiltDependencies:
+  - sharp
+  - unrs-resolver
+
+minimumReleaseAgeExclude:
+  - '@kanjou/config'
+  - '@kanjou/react'
+
+onlyBuiltDependencies:
+  - lefthook
